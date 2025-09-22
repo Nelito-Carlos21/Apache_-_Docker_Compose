@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Olá, Docker + Apache!</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Olá, mundo! 🚀</h1>
+      <p class="subtitle">Aplicação HTML servida por um container Apache (Docker Compose)</p>
+    </header>
+
+    <section class="card">
+      <h2>Descrição</h2>
+      <p>Esta página é um exemplo simples para testar um servidor Apache rodando dentro de um container via Docker Compose.</p>
+      <button id="btn">Clique para saudação</button>
+      <p id="greeting" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <p>Teste local: <a href="http://localhost:8080">http://localhost:8080</a></p>
+    </footer>
+  </main>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
